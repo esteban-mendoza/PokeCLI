@@ -6,11 +6,6 @@ spring:
   shell:
     interactive:
       enabled: true
-  devtools:
-    restart:
-      enabled: true
-      poll-interval: 1s
-      quiet-period: 400ms
   codec:
     max-in-memory-size: 2MB
 
