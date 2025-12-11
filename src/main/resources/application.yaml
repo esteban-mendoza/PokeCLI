@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: webclient-demo
+  main:
+    web-application-type: none # Disables web server for CLI application
+  shell:
+    interactive:
+      enabled: true
+  devtools:
+    restart:
+      enabled: true
+      poll-interval: 1s
+      quiet-period: 400ms
+  codec:
+    max-in-memory-size: 2MB
+
+app:
+  pokeapiclient:
+    base-url: https://pokeapi.co/api/v2
